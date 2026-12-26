@@ -1,0 +1,36 @@
+# Catppuccin Mocha Color Palette
+# Based on the Catppuccin Mocha theme
+
+mode = "dark"
+
+accent = "#89b4fa"
+selection = "#3d3d50"
+muted = "#5c637a"
+
+background = "#1e1e2e"
+dark_background = "#181825"
+darker_background = "#11111b"
+lighter_background = "#2a2a3e"
+
+foreground = "#e4e6e9"
+dark_foreground = "#7c7f99"
+light_foreground = "#cdd6f4"
+bright_foreground = "#e4e6e9"
+
+red = "#ed8796"
+orange = "#f5a97f"
+yellow = "#f9e2af"
+green = "#a6da95"
+cyan = "#89dceb"
+blue = "#89b4fa"
+magenta = "#c6a0f6"
+
+bright_red = "#f19fab"
+bright_yellow = "#fae8bf"
+bright_green = "#b8e1aa"
+bright_cyan = "#a1e3ef"
+bright_blue = "#a1c3fb"
+bright_magenta = "#d1b3f8"
+
+# Catppuccin's mauve, used for the app icons.
+icon_mark = "#c6a0f6"
