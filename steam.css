@@ -7,7 +7,7 @@ Color-only colortheme for Adwaita-for-Steam 5.x
 (https://github.com/tkashkin/Adwaita-for-Steam, MIT). It overrides Adwaita
 color variables only, never sizes or positions. Omarchy 4 does not apply
 steam.css by itself; see the README section "Steam" for how to pass this
-file to Adwaita-for-Steam with --custom-css (or Millennium).
+file to Adwaita-for-Steam with --custom-css.
 
 Last Modified: 2026-12-26
 
