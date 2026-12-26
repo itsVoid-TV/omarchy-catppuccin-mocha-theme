@@ -1,30 +1,232 @@
 # Catppuccin Mocha — Omarchy Theme
 
-A cozy, dark **Catppuccin Mocha**-inspired theme for **Omarchy**, bundled with a curated collection of pixel-art, atmospheric, and minimalist wallpapers.
+A cozy, dark **Catppuccin Mocha**-inspired theme for **Omarchy**, bundled with a curated collection of pixel-art, atmospheric, and minimalist wallpapers — plus matching extras for Ghostty, btop, Fastfetch, Neovim, the Omarchy 4 shell, icons and Steam.
 
 ## ✨ Features
 
-- Warm, low-eye-strain color palette inspired by Catppuccin Mocha.
+- Warm, low-eye-strain color palette in `colors.toml`, derived from Catppuccin Mocha.
 - Curated collection of bundled wallpapers (including an animated `.gif`).
 - Ready to drop into `~/.config/omarchy/themes/`.
+- **Ghostty** custom theme with the exact `colors.toml` palette (`extras/ghostty/`).
+- **btop** theme (`btop.theme`), applied automatically when the theme is active.
+- **Fastfetch** config with the Omarchy logo and the Hardware / Software / Age boxes in explicit Catppuccin Mocha colors (`extras/fastfetch/`).
+- **Neovim / LazyVim** spec for `catppuccin/nvim` with the theme's palette and transparent backgrounds (`extras/nvim/`).
+- **Omarchy 4 shell / menu** section overrides (`shell.*.toml`): blue → mauve gradient borders, blue-accented focus and selection, frosted menu and launcher cards.
+- **Icons**: the palette carries all Omarchy icon roles, including `icon_mark`, so the built-in Arcade/Papercraft sets are drawn in Catppuccin Mocha colors.
+- **Steam**: `steam.css`, a color-only theme for [Adwaita-for-Steam](https://github.com/tkashkin/Adwaita-for-Steam) 5.x (optional, one-time install).
+- **Walker** 2.x: optional static launcher stylesheet (`extras/walker/`) for a separate Walker setup — not needed for the Omarchy 4 menu.
+
+## 🖼️ Preview Gallery
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top"><img src="previews/ghostty.jpg" alt="Ghostty terminal using the Catppuccin Mocha custom theme"><br><sub><b>Ghostty</b> — custom theme, ANSI palette and prompt colors from <code>colors.toml</code></sub></td>
+<td width="50%" valign="top"><img src="previews/fastfetch.jpg" alt="Fastfetch with the Omarchy logo in mauve and green, blue and yellow info boxes"><br><sub><b>Fastfetch</b> — Omarchy layout with the Catppuccin Mocha palette (mauve logo, green/blue/yellow sections)</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="previews/btop.jpg" alt="btop using the Catppuccin Mocha btop theme"><br><sub><b>btop</b> — theme colors with <code>theme_background = false</code> (transparent boxes)</sub></td>
+<td width="50%" valign="top"><img src="previews/neovim.jpg" alt="Neovim with the Catppuccin Mocha plugin spec and transparent background"><br><sub><b>Neovim (LazyVim)</b> — <code>catppuccin-mocha</code> plugin spec with transparency</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="previews/menu.jpg" alt="Omarchy 4 menu with blue to mauve gradient border and accent-tinted selection"><br><sub><b>Omarchy 4 menu</b> — <code>shell.*.toml</code> overrides, rendered in the Quickshell shell</sub></td>
+<td width="50%" valign="top"><img src="previews/icons-arcade.png" width="280" alt="The built-in Arcade icon set drawn in Catppuccin Mocha colors"><br><sub><b>Arcade icons</b> — built-in set recolored from <code>colors.toml</code> (<code>icon_mark = #c6a0f6</code>)</sub></td>
+</tr>
+</table>
+
+<sub>Captured on Omarchy 4.6.3 with the theme's <code>backgrounds/dark-waves.jpg</code> on a separate headless Wayland session. The window shots use slightly translucent terminals (Ghostty <code>background-opacity</code> 0.92 / 0.78) and btop's <code>theme_background = false</code> to show the wallpaper; the files in this repo do not force those opacity options.</sub>
 
 ## 📦 Installation
 
-### Option 1: Clone directly (recommended)
+The commands below assume the theme lives at `~/.config/omarchy/themes/Catpuccin-Mocca` (the existing local folder name, shown as **Catpuccin Mocca** in Omarchy). `extras/` paths are relative to that directory — set it once for copy-paste:
+
 ```bash
-git clone https://github.com/itsVoid-TV/Omarchy-CatPuccin-Mocha-Theme.git ~/.config/omarchy/themes/Catppuccin-Mocha
+THEME="$HOME/.config/omarchy/themes/Catpuccin-Mocca"
 ```
 
-### Option 2: Clone or copy manually
-Clone the repository with the GitHub CLI (or download the `.zip` from GitHub) and copy it into your config folder:
+### Option 1: Clone directly (recommended)
+
 ```bash
-gh repo clone itsVoid-TV/Omarchy-CatPuccin-Mocha-Theme && cp -r ./Omarchy-CatPuccin-Mocha-Theme ~/.config/omarchy/themes/Catppuccin-Mocha
+git clone https://github.com/itsVoid-TV/Omarchy-Catpuccin-Mocca-Theme.git ~/.config/omarchy/themes/Catpuccin-Mocca
+```
+
+### Option 2: GitHub CLI
+
+```bash
+gh repo clone itsVoid-TV/Omarchy-Catpuccin-Mocca-Theme ~/.config/omarchy/themes/Catpuccin-Mocca
+```
+
+### Option 3: `omarchy theme install`
+
+```bash
+omarchy theme install https://github.com/itsVoid-TV/Omarchy-Catpuccin-Mocca-Theme.git
+```
+
+Omarchy derives the folder name from the repository URL, so this installs as `omarchy-catpuccin-mocca-theme` (shown as **Omarchy Catpuccin Mocca Theme**) next to the folder used above. The repository is private, so git/gh credentials are required either way.
+
+After cloning or pulling updates, apply or refresh the theme:
+
+```bash
+omarchy theme set "Catpuccin Mocca"
+# or, if it is already active and you only pulled changes:
+omarchy theme refresh
 ```
 
 ## 🚀 Usage
 
-1. Open your Omarchy Themes Menu: `CTRL` + `SUPER (Win)` + `T`
-2. Choose a wallpaper of your liking.
+1. Open the Omarchy menu: `SUPER + SPACE`.
+2. Go to **Appearance → Theme** and pick **Catpuccin Mocca** (or run `omarchy theme set "Catpuccin Mocca"`).
+3. **Appearance → Background** (also `SUPER + CTRL + SPACE`) cycles through the wallpapers of the active theme. The direct theme menu is `SUPER + CTRL + T`.
+
+Omarchy 4 generates the app configs (terminals, Hyprland, VS Code, shell, btop, …) from `colors.toml` when the theme is applied. `btop.theme` and the `shell.*.toml` section overrides in this repo are picked up automatically; everything under `extras/` and `steam.css` has to be installed once as described below.
+
+## 🧩 Components
+
+### Fastfetch
+
+`extras/fastfetch/config.jsonc` themes the Omarchy Fastfetch layout: the Omarchy logo from `~/.config/omarchy/branding/about.txt` in Catppuccin mauve (`#c6a0f6`), boxes with `#5c637a` borders, and section keys in green (`#a6da95`, Hardware), blue (`#89b4fa`, Software) and yellow (`#f9e2af`, Age / Uptime / Update). The module layout and Omarchy commands mirror the stock `/etc/fastfetch/config.jsonc`, so every line keeps working.
+
+```bash
+# Try it without touching any config:
+fastfetch -c "$THEME/extras/fastfetch/config.jsonc"
+
+# Make it your default Fastfetch config:
+mkdir -p ~/.config/fastfetch
+cp "$THEME/extras/fastfetch/config.jsonc" ~/.config/fastfetch/config.jsonc
+```
+
+Remove `~/.config/fastfetch/config.jsonc` to fall back to the system default. Omarchy 4.6.3 does not generate a Fastfetch template itself (Fastfetch reads `/etc/fastfetch/config.jsonc` unless a user config exists), so there is no automatic theme hook. The hex colors are therefore static: they mirror `colors.toml`, but do not update when you switch Omarchy themes. Requires Omarchy (the modules call `omarchy-version`, `omarchy-branding-about-cpu`, …); written for Fastfetch 2.72.0 as shipped with Omarchy 4.6.3.
+
+### Ghostty
+
+`extras/ghostty/themes/catppuccin-mocha-omarchy` is a self-contained Ghostty theme with background, foreground, cursor, selection and the 16 ANSI colors from `colors.toml`.
+
+```bash
+mkdir -p ~/.config/ghostty/themes
+cp "$THEME/extras/ghostty/themes/catppuccin-mocha-omarchy" ~/.config/ghostty/themes/
+```
+
+Omarchy loads its generated palette near the top of `~/.config/ghostty/config` with a `config-file = ?"~/.local/state/omarchy/current/theme/ghostty.conf"` line. To pin this theme, append the line from `extras/ghostty/ghostty.conf.snippet` at the **end** of `~/.config/ghostty/config`:
+
+```ini
+config-file = ?"~/.config/ghostty/themes/catppuccin-mocha-omarchy"
+```
+
+A later `config-file` overrides the earlier colors completely, so Ghostty keeps the Catppuccin Mocha palette even if another Omarchy theme is selected later (remove the line to follow theme switching again). Validate with `ghostty +validate-config`.
+
+For a standalone Ghostty setup without Omarchy's generated config, copy the theme file as above and set `theme = "catppuccin-mocha-omarchy"` in `~/.config/ghostty/config` instead.
+
+### btop
+
+`btop.theme` sits at the top level of the theme. Omarchy stages it as `~/.local/state/omarchy/current/theme/btop.theme`, which `~/.config/btop/themes/current.theme` points at, and btop uses it with the default `color_theme = "current"`. No manual step is needed; after pulling changes run `omarchy theme refresh` (or re-apply the theme).
+
+For a standalone btop installation:
+
+```bash
+mkdir -p ~/.config/btop/themes
+cp "$THEME/btop.theme" ~/.config/btop/themes/catppuccin-mocha.theme
+# then set in ~/.config/btop/btop.conf:
+#   color_theme = "catppuccin-mocha"
+```
+
+The theme sets a Mocha main background. To let btop draw on the terminal background (and show Ghostty's transparency or wallpaper, as in the preview), set `theme_background = false` in `~/.config/btop/btop.conf`.
+
+### Neovim (Catppuccin Mocha + transparency)
+
+`extras/nvim/lua/plugins/catppuccin-mocha.lua` is a LazyVim/`lazy.nvim` plugin spec for [`catppuccin/nvim`](https://github.com/catppuccin/nvim):
+
+- forces the `mocha` flavour and overrides its colors with the values from `colors.toml`,
+- enables built-in transparency (`transparent_background = true`, transparent floats, terminal colors) — no extra transparency plugin,
+- sources Omarchy's `plugin/after/transparency.lua` after applying the colorscheme,
+- re-applies Catppuccin after Omarchy's theme-hotreload `LazyReload` event, so the pinned colorscheme stays active.
+
+```bash
+cp "$THEME/extras/nvim/lua/plugins/catppuccin-mocha.lua" ~/.config/nvim/lua/plugins/
+# restart Neovim; lazy.nvim installs catppuccin/nvim on first start
+```
+
+Omarchy 4 does not stage `*.lua` files from a cloned theme repository; the active editor theme is regenerated as `~/.config/nvim/lua/plugins/theme.lua` (by default `aether.nvim` from `colors.toml`). That is why this extra lives in your Neovim config. Remove the file again to fall back to Omarchy's generated theme.
+
+> The spec pins the Mocha palette, so Neovim stays Mocha even if you switch Omarchy to another theme. Delete the plugin file when you want Neovim to follow other Omarchy themes again.
+
+### Omarchy 4 menu, bar and launcher (`shell.*.toml`)
+
+Omarchy 4's menu and bar are the Quickshell overlay `omarchy.menu` (`SUPER + SPACE`). Its colors come from a generated `shell.toml`; this repo ships section overrides that Omarchy merges into that file during `omarchy theme set` / `omarchy theme refresh`:
+
+| File | Section | Effect |
+| --- | --- | --- |
+| `shell.hyprland.toml` | `[hyprland]` | `active-border = "#89b4fa #c6a0f6 45deg"` (blue → mauve gradient) and matching foreground; reused by menu, launcher, popups, notifications and other shell surfaces |
+| `shell.menu.toml` | `[menu]` | Base card `#1e1e2e` at 0.97 alpha, crust scrim (`#11111b`, 0.55), selection tinted with the Catppuccin blue accent (background 0.18, border 0.6, accent text) |
+| `shell.launcher.toml` | `[launcher]` | Same tokens as the menu with a slightly more translucent card (0.94 alpha) |
+| `shell.controls.toml` | `[controls]` | Blue hover/focus/selected borders with subtle fills for buttons, dropdowns, tabs and list rows |
+
+After a fresh clone or a pull, run `omarchy theme refresh` so the sections are merged into `~/.local/state/omarchy/current/theme/shell.toml`; the shell reloads with the theme. To tweak individual keys for your machine, set them in `~/.config/omarchy/shell.toml` — those user values win over the theme's.
+
+### Icons
+
+Omarchy 4 separates **icon shapes** from **theme colors**: an icon set supplies SVG templates (`<App>.svg.tpl`) and Omarchy colors them with the active theme's palette on every theme switch. The templates read roles such as `{{ icon_main }}`, `{{ icon_body }}` and `{{ icon_mark }}`.
+
+`colors.toml` defines all of these roles, including `icon_mark = "#c6a0f6"` (Catppuccin mauve) for accent details. The built-in sets therefore already render in the theme's palette — the preview above shows **Arcade** drawn with this theme's colors. No separate icon set is bundled here, because Omarchy's three built-in sets (`arcade`, `papercraft`, `original`) are recolored automatically.
+
+```bash
+omarchy icons list
+omarchy icons set arcade      # or: papercraft, original
+omarchy icons current
+```
+
+The same switch is available in the menu under **Appearance → Icons**. To regenerate the icon sheet in this theme's colors:
+
+```bash
+omarchy-icons-preview /usr/share/omarchy/icons/arcade /tmp/icons-arcade.png "$THEME"
+```
+
+The committed `previews/icons-arcade.png` is that 2560×1440 sheet cropped to the icon grid.
+
+- **Own icon set (optional):** create a directory of `<App>.svg.tpl` files and install it from a git repository with `omarchy icons install <git-url>` (cloned to `~/.config/omarchy/icons/<name>/`, no root needed). A user set with the same name as a built-in set overlays it file by file. Community reference: [`kvorschk/omarchy-arrakis-icons`](https://github.com/kvorschk/omarchy-arrakis-icons) (GPL-2.0).
+- **GTK/Papirus alternative (optional, needs root):** install `papirus-icon-theme` (Arch `extra`) and the AUR package `papirus-folders-catppuccin-git`, then run `papirus-folders -C cat-mocha-blue --theme Papirus-Dark`. This only affects apps that use GTK icon themes; Omarchy's own icon system is independent of it.
+
+### Walker (optional, not part of Omarchy 4's menu)
+
+Omarchy 4.6.3 no longer uses Walker: the menu is the Quickshell overlay `omarchy.menu` on `SUPER + SPACE`, already themed by this repository through `colors.toml` and `shell.*.toml`. Nothing here needs Walker to be installed.
+
+For users who want Walker 2.x as a **separate** launcher next to the Omarchy menu, `extras/walker/themes/catppuccin-mocha/` contains a static GTK4 `style.css` using the palette from `colors.toml`, plus a setup guide in [`extras/walker/README.md`](extras/walker/README.md). Keep in mind:
+
+- `walker` is in the `omarchy` repository (`omarchy pkg add walker`), but its backend **Elephant** is only in the AUR (`elephant`, `elephant-desktopapplications`, `elephant-providerlist`).
+- Omarchy retired Walker with the Quattro upgrade; `omarchy-upgrade-to-quattro` removes Walker/Elephant packages and services.
+- The stylesheet is static (Walker does not read Omarchy palettes) and was not live-tested here because Walker and Elephant are not installed on Omarchy 4.6.3 by default.
+- `SUPER + SPACE` stays reserved for the Omarchy menu; the guide uses `SUPER + D` as an example keybind.
+
+### Steam (`steam.css`)
+
+`steam.css` is a color-only theme for [Adwaita-for-Steam](https://github.com/tkashkin/Adwaita-for-Steam) 5.x: it sets Adwaita color variables (window, view, header, sidebar, popover, accent swatches, status colors, …) from `colors.toml` and never changes sizes or layout. Omarchy 4 stages the file into the theme directory but does not inject it into Steam, so it has to be passed to the Adwaita-for-Steam installer once:
+
+```bash
+git clone https://github.com/tkashkin/Adwaita-for-Steam ~/.local/share/Adwaita-for-Steam
+cd ~/.local/share/Adwaita-for-Steam
+./install.py --color-theme catppuccin-mocha --color-scheme dark \
+  --custom-css "$HOME/.config/omarchy/themes/Catpuccin-Mocca/steam.css"
+```
+
+Then restart Steam completely. Notes:
+
+- `--custom-css` copies `steam.css` into the skin as `custom.css`. Adwaita-for-Steam 5.0 imports `custom.css` **before** the bundled color theme, and both declare `!important` variables on `:root`. `steam.css` therefore uses the higher-specificity `:root:root` selector, so its values from `colors.toml` win over the built-in palette.
+- `--color-theme catppuccin-mocha` is Adwaita-for-Steam's built-in Mocha palette and acts as a fallback for any variable not overridden by `steam.css`. Using only the built-in theme (`./install.py -c catppuccin-mocha`) works as well but is not tied to this repository's palette.
+- Add `--target flatpak` or `--target snap` if your Steam runs as Flatpak/Snap; run `./install.py -l` to list bundled color themes and extras. Uninstall with `./install.py -u` (plus the same `--target` if needed).
+- The stylesheet was checked for balanced syntax and variable coverage against Adwaita-for-Steam 5.0, but it has not been visually verified in a running Steam client here.
+- Other injectors such as Millennium or SFP are not covered by these instructions.
+
+### Which files are applied automatically?
+
+| Component | Files | Automatic with `omarchy theme set`? |
+| --- | --- | --- |
+| Palette, wallpapers, generated app themes | `colors.toml`, `backgrounds/` | Yes |
+| btop | `btop.theme` | Yes (staged as `current/theme/btop.theme`) |
+| Menu / bar / launcher / controls | `shell.*.toml` | Yes (merged into the generated `shell.toml`) |
+| Icon colors | `colors.toml` (`icon_mark`, icon roles) | Yes (built-in icon sets are recolored) |
+| Fastfetch | `extras/fastfetch/` | No — run with `fastfetch -c` or copy to `~/.config/fastfetch/config.jsonc` |
+| Ghostty | `extras/ghostty/` | No — copy theme file and add the `config-file` line |
+| Neovim | `extras/nvim/` | No — copy the Lua spec into `~/.config/nvim/lua/plugins/` |
+| Steam | `steam.css` | No — pass it to Adwaita-for-Steam's `install.py --custom-css` |
+| Walker | `extras/walker/` | No — optional separate launcher |
 
 ## 🖼️ Wallpapers
 
@@ -47,7 +249,11 @@ All wallpapers in this theme are sourced from [SleepyCatHey/CozyPixels](https://
 ## 🙏 Credits
 
 - **Wallpapers:** [SleepyCatHey/CozyPixels](https://github.com/SleepyCatHey/CozyPixels)
-- **Color Palette Inspiration:** [Catppuccin](https://github.com/catppuccin/catppuccin)
+- **Color Palette Inspiration:** [Catppuccin](https://github.com/catppuccin/catppuccin) (MIT)
+- **Omarchy:** [omacom/omarchy](https://github.com/omacom/omarchy) (MIT) — theme templates, shell section overrides, built-in icon sets `arcade`, `papercraft` and `original`
+- **Adwaita-for-Steam:** [tkashkin/Adwaita-for-Steam](https://github.com/tkashkin/Adwaita-for-Steam) (MIT, version 5.x) — `steam.css` uses its color variable names and loads through its `--custom-css` option
+- **catppuccin.nvim:** [catppuccin/nvim](https://github.com/catppuccin/nvim) (MIT) — Neovim colorscheme used by `extras/nvim/`
+- **Walker:** [abenz1267/walker](https://github.com/abenz1267/walker) (GPL-3.0) — `extras/walker/themes/catppuccin-mocha/style.css` is a Catppuccin Mocha adaptation of Walker's default theme stylesheet and is licensed GPL-3.0-or-later
 
 ## 📰 License
 

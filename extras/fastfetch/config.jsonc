@@ -1,0 +1,182 @@
+{
+  // Catppuccin Mocha (Omarchy) — Fastfetch theme
+  //
+  // Palette source: colors.toml in this repository. Fastfetch configs are
+  // static (Fastfetch does not read Omarchy palette files), so the hex values
+  // below mirror colors.toml. Edit them here if the palette changes.
+  //
+  // Layout mirrors Omarchy's stock /etc/fastfetch/config.jsonc (the Omarchy
+  // logo from ~/.config/omarchy/branding/about.txt plus the Hardware, Software
+  // and Age / Uptime / Update boxes built from Omarchy commands).
+  //
+  // Try it:     fastfetch -c "<theme>/extras/fastfetch/config.jsonc"
+  // Install:    cp "<theme>/extras/fastfetch/config.jsonc" ~/.config/fastfetch/config.jsonc
+  // Uninstall:  remove ~/.config/fastfetch/config.jsonc (falls back to /etc/fastfetch/config.jsonc)
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/omarchy/branding/about.txt",
+    // Mauve (icon_mark in colors.toml)
+    "color": { "1": "#c6a0f6" },
+    "padding": {
+      "top": 2,
+      "right": 6,
+      "left": 2
+    }
+  },
+  "display": {
+    "disableLinewrap": true
+  },
+  "modules": [
+    "break",
+    "break",
+    {
+      // Border: muted overlay (#5c637a)
+      "type": "custom",
+      "format": "\u001b[38;2;92;99;122m┌──────────────────────Hardware──────────────────────┐\u001b[39m"
+    },
+    {
+      // Hardware section: green (#a6da95)
+      "type": "host",
+      "key": " PC",
+      "keyColor": "#a6da95"
+    },
+    {
+      "type": "command",
+      "key": "│ ├",
+      "keyColor": "#a6da95",
+      "text": "omarchy-branding-about-cpu name"
+    },
+    {
+      "type": "command",
+      "key": " ",
+      "format": "\u001b[38;2;166;218;149m│ │   \u001b[39m{result}",
+      "text": "omarchy-branding-about-cpu details"
+    },
+    {
+      "type": "gpu",
+      "key": "│ ├",
+      "detectionMethod": "pci",
+      "format": "{name}",
+      "keyColor": "#a6da95"
+    },
+    {
+      "type": "display",
+      "key": "│ ├󱄄",
+      "keyColor": "#a6da95"
+    },
+    {
+      "type": "disk",
+      "key": "│ ├󰋊",
+      "keyColor": "#a6da95"
+    },
+    {
+      "type": "memory",
+      "key": "└ └",
+      "keyColor": "#a6da95"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;92;99;122m└────────────────────────────────────────────────────┘\u001b[39m"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;92;99;122m┌──────────────────────Software──────────────────────┐\u001b[39m"
+    },
+    {
+      // Software section: blue (#89b4fa, the theme accent)
+      "type": "command",
+      "key": "\ue900 OS",
+      "keyColor": "#89b4fa",
+      "text": "version=$(omarchy-version) && echo \"Omarchy $version\""
+    },
+    {
+      "type": "command",
+      "key": "│ ├󰘬",
+      "keyColor": "#89b4fa",
+      "text": "omarchy-version-branch"
+    },
+    {
+      "type": "command",
+      "key": "│ ├󰔫",
+      "keyColor": "#89b4fa",
+      "text": "channel=$(omarchy-version-channel); echo \"$channel\""
+    },
+    {
+      "type": "title",
+      "key": "│ ├󰟀",
+      "keyColor": "#89b4fa",
+      "format": "{host-name}"
+    },
+    {
+      "type": "kernel",
+      "key": "│ ├",
+      "keyColor": "#89b4fa"
+    },
+    {
+      "type": "wm",
+      "key": "│ ├",
+      "keyColor": "#89b4fa"
+    },
+    {
+      "type": "de",
+      "key": " DE",
+      "keyColor": "#89b4fa"
+    },
+    {
+      "type": "packages",
+      "key": "│ ├󰏖",
+      "keyColor": "#89b4fa"
+    },
+    {
+      "type": "wmtheme",
+      "key": "│ ├󰉼",
+      "keyColor": "#89b4fa"
+    },
+    {
+      "type": "command",
+      "key": "│ ├󰸌",
+      "keyColor": "#89b4fa",
+      "text": "theme=$(omarchy-theme-current); echo -e \"$theme \\e[38m●\\e[37m●\\e[36m●\\e[35m●\\e[34m●\\e[33m●\\e[32m●\\e[31m●\""
+    },
+    {
+      "type": "terminalfont",
+      "key": "└ └",
+      "keyColor": "#89b4fa"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;92;99;122m└────────────────────────────────────────────────────┘\u001b[39m"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;92;99;122m┌────────────────Age / Uptime / Update───────────────┐\u001b[39m"
+    },
+    {
+      // Age / Uptime / Update section: yellow (#f9e2af)
+      "type": "command",
+      "key": "󱦟 OS Age",
+      "keyColor": "#f9e2af",
+      "text": "days=$(( ($(date +%s) - $(stat -c %W /var/log)) / 86400 )); omarchy-i18n --count \"$days\" about.days \"$days\""
+    },
+    {
+      "type": "command",
+      "key": "󱫐 Uptime",
+      "keyColor": "#f9e2af",
+      "text": "up=$(cut -d. -f1 /proc/uptime); d=$((up / 86400)); h=$((up % 86400 / 3600)); m=$((up % 3600 / 60)); if [ \"$d\" -gt 0 ]; then omarchy-i18n agents.durationDaysHours \"$d\" \"$h\"; elif [ \"$h\" -gt 0 ]; then omarchy-i18n battery.durationHoursMinutes \"$h\" \"$m\"; else omarchy-i18n battery.durationMinutes \"$m\"; fi"
+    },
+    {
+      "type": "command",
+      "key": " Update",
+      "keyColor": "#f9e2af",
+      "text": "updated=$(omarchy-version-pkgs); echo \"$updated\""
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;92;99;122m└────────────────────────────────────────────────────┘\u001b[39m"
+    },
+    "break"
+  ]
+}

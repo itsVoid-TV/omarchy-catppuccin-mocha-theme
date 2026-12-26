@@ -1,0 +1,115 @@
+/*
+
+Catppuccin Mocha (Omarchy) — Steam color theme
+Palette source: colors.toml in this repository.
+
+Color-only colortheme for Adwaita-for-Steam 5.x
+(https://github.com/tkashkin/Adwaita-for-Steam, MIT). It overrides Adwaita
+color variables only, never sizes or positions. Omarchy 4 does not apply
+steam.css by itself; see the README section "Steam" for how to pass this
+file to Adwaita-for-Steam with --custom-css.
+
+Adwaita-for-Steam 5.0 imports custom.css BEFORE the bundled color theme, and
+both declare !important :root variables. The selector below is therefore
+`:root:root` (higher specificity), so the colors.toml values win over the
+bundled theme's declarations regardless of import order.
+
+Last Modified: 2026-12-26
+
+*/
+
+:root:root
+{
+    --adw-color-scheme: dark !important;
+
+    /* Accent: Catppuccin Mocha blue (#89b4fa) */
+    --adw-accent-bg-light: var(--adw-system-accent, #89b4fa) !important;
+    --adw-accent-bg-dark: var(--adw-system-accent, #89b4fa) !important;
+    --adw-accent-fg: #11111b !important;
+
+    /* Destructive: red (#ed8796) */
+    --adw-destructive-bg-light: #ed8796 !important;
+    --adw-destructive-bg-dark: #ed8796 !important;
+    --adw-destructive-fg: #11111b !important;
+
+    /* Success: green (#a6da95) */
+    --adw-success-bg-light: #a6da95 !important;
+    --adw-success-bg-dark: #a6da95 !important;
+    --adw-success-fg: #11111b !important;
+
+    /* Warning: yellow (#f9e2af) */
+    --adw-warning-bg-light: #f9e2af !important;
+    --adw-warning-bg-dark: #f9e2af !important;
+    --adw-warning-fg: rgba(0, 0, 0, 0.8) !important;
+
+    /* Error: red (#ed8796) */
+    --adw-error-bg-light: #ed8796 !important;
+    --adw-error-bg-dark: #ed8796 !important;
+    --adw-error-fg: #11111b !important;
+
+    /* Window: base #1e1e2e, text #e4e6e9 */
+    --adw-window-bg: #1e1e2e !important;
+    --adw-window-fg: #e4e6e9 !important;
+
+    /* Views: crust #181825 */
+    --adw-view-bg: #181825 !important;
+    --adw-view-fg: #e4e6e9 !important;
+
+    /* Header bar: crust #11111b, backdrop base #1e1e2e */
+    --adw-headerbar-bg: #11111b !important;
+    --adw-headerbar-fg: #e4e6e9 !important;
+    --adw-headerbar-backdrop: #1e1e2e !important;
+    --adw-headerbar-border: #cdd6f4 !important;
+    --adw-headerbar-shade: rgba(0, 0, 0, 0.36) !important;
+    --adw-headerbar-darker-shade: rgba(0, 0, 0, 0.9) !important;
+
+    /* Sidebar: crust #11111b */
+    --adw-sidebar-bg: #11111b !important;
+    --adw-sidebar-fg: #e4e6e9 !important;
+    --adw-sidebar-backdrop: #1e1e2e !important;
+    --adw-sidebar-shade: rgba(0, 0, 0, 0.36) !important;
+
+    /* Secondary sidebar: mantle #181825 */
+    --adw-secondary-sidebar-bg: #181825 !important;
+    --adw-secondary-sidebar-fg: #e4e6e9 !important;
+    --adw-secondary-sidebar-backdrop: #1e1e2e !important;
+    --adw-secondary-sidebar-border: rgba(0, 0, 0, 0.36) !important;
+    --adw-secondary-sidebar-shade: rgba(0, 0, 0, 0.36) !important;
+
+    /* Cards */
+    --adw-card-bg: rgba(255, 255, 255, 0.08) !important;
+    --adw-card-fg: #e4e6e9 !important;
+    --adw-card-shade: rgba(0, 0, 0, 0.36) !important;
+
+    /* Dialogs: base #1e1e2e */
+    --adw-dialog-bg: #1e1e2e !important;
+    --adw-dialog-fg: #e4e6e9 !important;
+
+    /* Popovers: lighter background #2a2a3e */
+    --adw-popover-bg: #2a2a3e !important;
+    --adw-popover-fg: #e4e6e9 !important;
+    --adw-popover-shade: rgba(0, 0, 0, 0.36) !important;
+
+    /* Thumbnails: lighter background #2a2a3e */
+    --adw-thumbnail-bg: #2a2a3e !important;
+    --adw-thumbnail-fg: #e4e6e9 !important;
+
+    /* Miscellaneous */
+    --adw-shade: rgba(0, 0, 0, 0.36) !important;
+    --adw-banner: #5c637a !important;
+
+    --adw-user-offline: #5c637a !important;
+    --adw-user-online: #89b4fa !important;
+    --adw-user-ingame: #a6da95 !important;
+
+    /* Accent swatches from colors.toml */
+    --adw-accent-blue: #89b4fa !important;
+    --adw-accent-teal: #89dceb !important;
+    --adw-accent-green: #a6da95 !important;
+    --adw-accent-yellow: #f9e2af !important;
+    --adw-accent-orange: #f5a97f !important;
+    --adw-accent-red: #ed8796 !important;
+    --adw-accent-pink: #f19fab !important;
+    --adw-accent-purple: #c6a0f6 !important;
+    --adw-accent-slate: #5c637a !important;
+}
