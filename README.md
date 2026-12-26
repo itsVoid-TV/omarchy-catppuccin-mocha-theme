@@ -208,7 +208,7 @@ cd ~/.local/share/Adwaita-for-Steam
 
 Then restart Steam completely. Notes:
 
-- `--custom-css` copies `steam.css` into the skin as `custom.css` and loads it **after** the selected color theme, so the values from `colors.toml` win.
+- `--custom-css` copies `steam.css` into the skin as `custom.css`. Adwaita-for-Steam 5.0 imports `custom.css` **before** the bundled color theme, and both declare `!important` variables on `:root`. `steam.css` therefore uses the higher-specificity `:root:root` selector, so its values from `colors.toml` win over the built-in palette.
 - `--color-theme catppuccin-mocha` is Adwaita-for-Steam's built-in Mocha palette and acts as a fallback for any variable not overridden by `steam.css`. Using only the built-in theme (`./install.py -c catppuccin-mocha`) works as well but is not tied to this repository's palette.
 - Add `--target flatpak` or `--target snap` if your Steam runs as Flatpak/Snap; run `./install.py -l` to list bundled color themes and extras. Uninstall with `./install.py -u` (plus the same `--target` if needed).
 - The stylesheet was checked for balanced syntax and variable coverage against Adwaita-for-Steam 5.0, but it has not been visually verified in a running Steam client here.

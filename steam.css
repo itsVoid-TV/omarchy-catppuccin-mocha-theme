@@ -9,11 +9,16 @@ color variables only, never sizes or positions. Omarchy 4 does not apply
 steam.css by itself; see the README section "Steam" for how to pass this
 file to Adwaita-for-Steam with --custom-css.
 
+Adwaita-for-Steam 5.0 imports custom.css BEFORE the bundled color theme, and
+both declare !important :root variables. The selector below is therefore
+`:root:root` (higher specificity), so the colors.toml values win over the
+bundled theme's declarations regardless of import order.
+
 Last Modified: 2026-12-26
 
 */
 
-:root
+:root:root
 {
     --adw-color-scheme: dark !important;
 
