@@ -1,0 +1,13 @@
+# Omarchy variant: pin Ghostty to Catppuccin Mocha (this repository's palette).
+#
+# Omarchy's generated palette is loaded near the top of ~/.config/ghostty/config:
+#   config-file = ?"~/.local/state/omarchy/current/theme/ghostty.conf"
+# Append this line at the END of that file. A later `config-file` overrides the
+# earlier colors completely, so Ghostty keeps the Mocha palette even when
+# another Omarchy theme is active. Remove the line to follow Omarchy switching.
+#
+# (Do not use `theme = "catppuccin-mocha-omarchy"` after Omarchy's line: colors
+# set explicitly by a config file take precedence over the theme's own
+# background/foreground. `theme = ...` is the right choice for a standalone
+# Ghostty setup without Omarchy's generated config.)
+config-file = ?"~/.config/ghostty/themes/catppuccin-mocha-omarchy"
