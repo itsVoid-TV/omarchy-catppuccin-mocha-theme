@@ -1,0 +1,16 @@
+# Omarchy 4 menu (SUPER + SPACE). Clipboard and emoji menus inherit these
+# tokens. Section override for the generated shell.toml: slightly translucent
+# base card with the blue->mauve border, crust scrim and accent-tinted selection.
+[menu]
+background                = "#1e1e2e"
+background-alpha          = 0.97
+text                      = "#e4e6e9"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+scrim                     = "#11111b"
+scrim-alpha               = 0.55
+selected-background       = "#89b4fa"
+selected-background-alpha = 0.18
+selected-text             = "#89b4fa"
+selected-border           = "#89b4fa"
+selected-border-alpha     = 0.6

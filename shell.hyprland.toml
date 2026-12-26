@@ -1,0 +1,7 @@
+# Shared Hyprland-style border token for the Omarchy 4 shell (bar, menu,
+# launcher, popups, notifications, polkit, lock). This section override is
+# merged into the shell.toml Omarchy generates from colors.toml.
+# Palette: colors.toml — Catppuccin blue -> mauve.
+[hyprland]
+active-border            = "#89b4fa #c6a0f6 45deg"
+active-border-foreground = "#e4e6e9"

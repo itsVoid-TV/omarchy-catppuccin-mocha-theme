@@ -1,0 +1,30 @@
+# Interactive control chrome (buttons, dropdowns, tab strips, list rows).
+# Section override for the generated shell.toml: focus, hover and selected
+# states pick up the Catppuccin blue accent instead of plain foreground.
+[controls]
+normal-color        = "#e4e6e9"
+normal-fill-alpha   = 0.04
+normal-border       = "#e4e6e9"
+normal-border-width = 1
+normal-border-alpha = 0.4
+
+hover-cursor-color        = "#e4e6e9"
+hover-cursor-fill-alpha   = 0.08
+hover-cursor-border       = "#89b4fa"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.45
+
+focus-color        = "#e4e6e9"
+focus-fill-alpha   = 0.08
+focus-border       = "#89b4fa"
+focus-border-width = 1
+focus-border-alpha = 0.65
+
+selected-color        = "#e4e6e9"
+selected-fill-alpha   = 0.14
+selected-border       = "#89b4fa"
+selected-border-width = 1
+selected-border-alpha = 0.8
+
+pressed-fill-alpha   = 0.22
+selection-fill-alpha = 0.35
