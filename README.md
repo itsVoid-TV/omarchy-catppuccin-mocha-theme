@@ -253,7 +253,7 @@ All wallpapers in this theme are sourced from [SleepyCatHey/CozyPixels](https://
 - **Omarchy:** [omacom/omarchy](https://github.com/omacom/omarchy) (MIT) — theme templates, shell section overrides, built-in icon sets `arcade`, `papercraft` and `original`
 - **Adwaita-for-Steam:** [tkashkin/Adwaita-for-Steam](https://github.com/tkashkin/Adwaita-for-Steam) (MIT, version 5.x) — `steam.css` uses its color variable names and loads through its `--custom-css` option
 - **catppuccin.nvim:** [catppuccin/nvim](https://github.com/catppuccin/nvim) (MIT) — Neovim colorscheme used by `extras/nvim/`
-- **Walker:** [abenz1267/walker](https://github.com/abenz1267/walker) (GPL-3.0) — `extras/walker/` contains an original stylesheet written for Walker 2.x's theme selectors
+- **Walker:** [abenz1267/walker](https://github.com/abenz1267/walker) (GPL-3.0) — `extras/walker/themes/catppuccin-mocha/style.css` is a Catppuccin Mocha adaptation of Walker's default theme stylesheet and is licensed GPL-3.0-or-later
 
 ## 📰 License
 

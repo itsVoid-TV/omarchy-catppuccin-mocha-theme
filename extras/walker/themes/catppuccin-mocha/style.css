@@ -1,8 +1,10 @@
 /* Catppuccin Mocha (Omarchy) — optional Walker 2.x theme.
+ * SPDX-License-Identifier: GPL-3.0-or-later
  *
- * Colors come from this repository's colors.toml. Walker does not read
- * omarchy theme files, so this palette is static: edit or re-copy this file
- * if the theme palette changes.
+ * Adapted from Walker's default theme stylesheet (resources/themes/default/
+ * style.css, abenz1267/walker, GPL-3.0). Colors come from this repository's
+ * colors.toml. Walker does not read omarchy theme files, so this palette is
+ * static: edit or re-copy this file if the theme palette changes.
  *
  * Walker inherits its default layout, keybinds and previews when a theme
  * directory only ships style.css. See ../README.md for installation.

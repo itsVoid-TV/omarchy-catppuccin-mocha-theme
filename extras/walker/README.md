@@ -56,5 +56,6 @@ o.bind("SUPER + D", "Walker launcher", "walker")
 - This extra was written against Walker 2.17's theme structure but was not
   live-tested here because Walker and Elephant are not installed on Omarchy
   4.6.3 by default.
-- Walker is licensed GPL-3.0; this stylesheet is original CSS using Walker's
-  documented theme selectors.
+- `style.css` is adapted from Walker's default theme stylesheet and is
+  therefore licensed GPL-3.0-or-later, like Walker itself
+  ([abenz1267/walker](https://github.com/abenz1267/walker), GPL-3.0).
