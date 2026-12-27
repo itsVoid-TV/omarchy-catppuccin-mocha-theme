@@ -267,8 +267,37 @@ All wallpapers in this theme are sourced from [SleepyCatHey/CozyPixels](https://
 ## 📰 License
 
 - **Theme code, palette, configuration and documentation**: MIT License — see [`LICENSE`](LICENSE). Copyright (c) 2026 itsVoid-TV.
-- **Wallpapers** (`backgrounds/`): sourced from [SleepyCatHey/CozyPixels](https://github.com/SleepyCatHey/CozyPixels), MIT License, Copyright (c) 2025 Sam! — the full notice is included in [`LICENSE`](LICENSE). Some wallpapers were recompressed to WebP for this theme; the artwork itself is unchanged in spirit and credit stays with the original authors.
+- **Wallpapers** (`backgrounds/`): sourced from [SleepyCatHey/CozyPixels](https://github.com/SleepyCatHey/CozyPixels), MIT License, Copyright (c) 2025 Sam! — the full notice is in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) and repeated below. Some wallpapers were recompressed to WebP for this theme; the artwork itself is unchanged in spirit and credit stays with the original authors.
 - **Walker stylesheet** (`extras/walker/themes/catppuccin-mocha/style.css`): GPL-3.0-or-later, as it is a Catppuccin Mocha adaptation of Walker's default theme stylesheet.
+
+<details>
+<summary><b>Third-party license texts</b> (also in <code>THIRD_PARTY_NOTICES.md</code>)</summary>
+
+**Wallpapers — MIT License, Copyright (c) 2025 Sam!**
+
+```text
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+**Walker stylesheet — GPL-3.0-or-later:** `extras/walker/themes/catppuccin-mocha/style.css` is a Catppuccin Mocha adaptation of Walker's default theme stylesheet and is licensed under the GNU General Public License v3.0 or later, not the MIT License above.
+
+</details>
 
 If you own artwork in this repository and would like it removed or credited differently:
 1. Create an issue with proof of ownership.
