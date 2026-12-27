@@ -18,6 +18,11 @@ A cozy, dark **Catppuccin Mocha**-inspired theme for **Omarchy**, bundled with a
 
 ## 🖼️ Preview Gallery
 
+<p align="center">
+  <a href="preview.png"><img src="preview.png" alt="Full Catppuccin Mocha desktop on Omarchy with wallpaper, top bar, terminal, Neovim, btop and the Omarchy menu"></a><br>
+  <sub><b>Full desktop</b> — <code>preview.png</code>, a 16:9 Omarchy desktop with Ghostty, Neovim, btop and the Omarchy menu open</sub>
+</p>
+
 <table width="100%">
 <tr>
 <td width="50%" valign="top"><img src="previews/ghostty.jpg" alt="Ghostty terminal using the Catppuccin Mocha custom theme"><br><sub><b>Ghostty</b> — custom theme, ANSI palette and prompt colors from <code>colors.toml</code></sub></td>
@@ -33,40 +38,42 @@ A cozy, dark **Catppuccin Mocha**-inspired theme for **Omarchy**, bundled with a
 </tr>
 </table>
 
-<sub>Captured on Omarchy 4.6.3 with the theme's <code>backgrounds/dark-waves.jpg</code> on a separate headless Wayland session. The window shots use slightly translucent terminals (Ghostty <code>background-opacity</code> 0.92 / 0.78) and btop's <code>theme_background = false</code> to show the wallpaper; the files in this repo do not force those opacity options.</sub>
+<sub>Captured on Omarchy 4.6.3 with the theme's <code>backgrounds/dark-waves.jpg</code> on a separate headless Wayland session. The window shots use slightly translucent terminals (Ghostty <code>background-opacity</code> 0.92 / 0.78) and btop's <code>theme_background = false</code> to show the wallpaper; the files in this repo do not force those opacity options. No tokens or private windows are visible.</sub>
 
 ## 📦 Installation
 
-The commands below assume the theme lives at `~/.config/omarchy/themes/Catpuccin-Mocca` (the existing local folder name, shown as **Catpuccin Mocca** in Omarchy). `extras/` paths are relative to that directory — set it once for copy-paste:
+This is the public repository [`itsVoid-TV/omarchy-catppuccin-mocha-theme`](https://github.com/itsVoid-TV/omarchy-catppuccin-mocha-theme) (theme page: `themes.omarchy.org/themes/catppuccin-mocha` once listed). Omarchy derives the install name `catppuccin-mocha` from the repository name, so the canonical folder is `~/.config/omarchy/themes/catppuccin-mocha` and the theme appears as **Catppuccin Mocha**. The commands below use that folder — set it once for copy-paste:
 
 ```bash
-THEME="$HOME/.config/omarchy/themes/Catpuccin-Mocca"
+THEME="$HOME/.config/omarchy/themes/catppuccin-mocha"
 ```
 
-### Option 1: Clone directly (recommended)
+### Option 1: `omarchy theme install` (recommended)
 
 ```bash
-git clone https://github.com/itsVoid-TV/Omarchy-Catpuccin-Mocca-Theme.git ~/.config/omarchy/themes/Catpuccin-Mocca
+omarchy theme install https://github.com/itsVoid-TV/omarchy-catppuccin-mocha-theme.git
 ```
 
-### Option 2: GitHub CLI
+Omarchy clones the repository to `~/.config/omarchy/themes/catppuccin-mocha` and applies it immediately. Subfolders such as `extras/` stay in the theme directory; top-level `.lua` files, terminal configs, `vscode.json` and symlinks are dropped by Omarchy when staging a repository theme (this repo has none of those at the root).
+
+### Option 2: Clone directly or with GitHub CLI
 
 ```bash
-gh repo clone itsVoid-TV/Omarchy-Catpuccin-Mocca-Theme ~/.config/omarchy/themes/Catpuccin-Mocca
+git clone https://github.com/itsVoid-TV/omarchy-catppuccin-mocha-theme.git ~/.config/omarchy/themes/catppuccin-mocha
+# or
+gh repo clone itsVoid-TV/omarchy-catppuccin-mocha-theme ~/.config/omarchy/themes/catppuccin-mocha
 ```
 
-### Option 3: `omarchy theme install`
+### Option 3: Marketplace
 
-```bash
-omarchy theme install https://github.com/itsVoid-TV/Omarchy-Catpuccin-Mocca-Theme.git
-```
+Once the theme is listed, install it from the [Omarchy Theme Marketplace](https://themes.omarchy.org/) or with the Omarchy theme browser. Marketplace installs are managed copies of the repository; if `extras/` is not present in your installation and you want the optional extras, clone the repository as above.
 
-Omarchy derives the folder name from the repository URL, so this installs as `omarchy-catpuccin-mocca-theme` (shown as **Omarchy Catpuccin Mocca Theme**) next to the folder used above. The repository is private, so git/gh credentials are required either way.
+> **Existing local checkouts:** an older folder named `Catpuccin-Mocca` (shown as **Catpuccin Mocca**) still works exactly the same — just point `THEME` at that folder and pick that name when switching themes.
 
 After cloning or pulling updates, apply or refresh the theme:
 
 ```bash
-omarchy theme set "Catpuccin Mocca"
+omarchy theme set catppuccin-mocha
 # or, if it is already active and you only pulled changes:
 omarchy theme refresh
 ```
@@ -74,10 +81,10 @@ omarchy theme refresh
 ## 🚀 Usage
 
 1. Open the Omarchy menu: `SUPER + SPACE`.
-2. Go to **Appearance → Theme** and pick **Catpuccin Mocca** (or run `omarchy theme set "Catpuccin Mocca"`).
+2. Go to **Appearance → Theme** and pick **Catppuccin Mocha** (or run `omarchy theme set catppuccin-mocha`).
 3. **Appearance → Background** (also `SUPER + CTRL + SPACE`) cycles through the wallpapers of the active theme. The direct theme menu is `SUPER + CTRL + T`.
 
-Omarchy 4 generates the app configs (terminals, Hyprland, VS Code, shell, btop, …) from `colors.toml` when the theme is applied. `btop.theme` and the `shell.*.toml` section overrides in this repo are picked up automatically; everything under `extras/` and `steam.css` has to be installed once as described below.
+Omarchy 4 generates the app configs (terminals, Hyprland, VS Code, shell, btop, …) from `colors.toml` when the theme is applied. `btop.theme` and the `shell.*.toml` section overrides in this repo are picked up automatically; everything under `extras/` and `steam.css` has to be installed once as described below. Omarchy never executes code from a theme repository — `extras/` is a folder of optional configs for you to copy, not an auto-applied hook.
 
 ## 🧩 Components
 
@@ -203,7 +210,7 @@ For users who want Walker 2.x as a **separate** launcher next to the Omarchy men
 git clone https://github.com/tkashkin/Adwaita-for-Steam ~/.local/share/Adwaita-for-Steam
 cd ~/.local/share/Adwaita-for-Steam
 ./install.py --color-theme catppuccin-mocha --color-scheme dark \
-  --custom-css "$HOME/.config/omarchy/themes/Catpuccin-Mocca/steam.css"
+  --custom-css "$THEME/steam.css"
 ```
 
 Then restart Steam completely. Notes:
@@ -228,6 +235,8 @@ Then restart Steam completely. Notes:
 | Steam | `steam.css` | No — pass it to Adwaita-for-Steam's `install.py --custom-css` |
 | Walker | `extras/walker/` | No — optional separate launcher |
 
+`omarchy theme install` and `git clone` keep `extras/` beside the staged theme files, so you can copy from `$THEME/extras/` directly; Omarchy itself only stages those files and never runs them.
+
 ## 🖼️ Wallpapers
 
 All wallpapers in this theme are sourced from [SleepyCatHey/CozyPixels](https://github.com/SleepyCatHey/CozyPixels) — huge thanks to him!
@@ -236,11 +245,11 @@ All wallpapers in this theme are sourced from [SleepyCatHey/CozyPixels](https://
 <p align="center"><strong>Click any preview to open the full-size wallpaper.</strong></p>
 
 <table width="100%">
-<tr><td><a href="backgrounds/artificial-valley.jpg"><img src="backgrounds/artificial-valley.jpg" width="100%" alt="artificial-valley"></a></td><td><a href="backgrounds/bars.jpg"><img src="backgrounds/bars.jpg" width="100%" alt="bars"></a></td><td><a href="backgrounds/basement.jpg"><img src="backgrounds/basement.jpg" width="100%" alt="basement"></a></td><td><a href="backgrounds/car-wreck.png"><img src="backgrounds/car-wreck.png" width="100%" alt="car-wreck"></a></td></tr>
-<tr><td><a href="backgrounds/clouds-5.jpg"><img src="backgrounds/clouds-5.jpg" width="100%" alt="clouds-5"></a></td><td><a href="backgrounds/clouds.png"><img src="backgrounds/clouds.png" width="100%" alt="clouds"></a></td><td><a href="backgrounds/cool.jpg"><img src="backgrounds/cool.jpg" width="100%" alt="cool"></a></td><td><a href="backgrounds/cottages-river.png"><img src="backgrounds/cottages-river.png" width="100%" alt="cottages-river"></a></td></tr>
-<tr><td><a href="backgrounds/dark-waves.jpg"><img src="backgrounds/dark-waves.jpg" width="100%" alt="dark-waves"></a></td><td><a href="backgrounds/disco.png"><img src="backgrounds/disco.png" width="100%" alt="disco"></a></td><td><a href="backgrounds/droplets.png"><img src="backgrounds/droplets.png" width="100%" alt="droplets"></a></td><td><a href="backgrounds/eclipse.jpg"><img src="backgrounds/eclipse.jpg" width="100%" alt="eclipse"></a></td></tr>
-<tr><td><a href="backgrounds/excalibur-lake.jpg"><img src="backgrounds/excalibur-lake.jpg" width="100%" alt="excalibur-lake"></a></td><td><a href="backgrounds/fireplace.gif"><img src="backgrounds/fireplace.gif" width="100%" alt="fireplace"></a></td><td><a href="backgrounds/flying-comets-clouds.jpg"><img src="backgrounds/flying-comets-clouds.jpg" width="100%" alt="flying-comets-clouds"></a></td><td><a href="backgrounds/keyboard.png"><img src="backgrounds/keyboard.png" width="100%" alt="keyboard"></a></td></tr>
-<tr><td><a href="backgrounds/lantern-light-room.png"><img src="backgrounds/lantern-light-room.png" width="100%" alt="lantern-light-room"></a></td><td><a href="backgrounds/minimalist-black-hole.png"><img src="backgrounds/minimalist-black-hole.png" width="100%" alt="minimalist-black-hole"></a></td><td><a href="backgrounds/pixel-planet.png"><img src="backgrounds/pixel-planet.png" width="100%" alt="pixel-planet"></a></td><td><a href="backgrounds/puffy-stars.jpg"><img src="backgrounds/puffy-stars.jpg" width="100%" alt="puffy-stars"></a></td></tr>
+<tr><td><a href="backgrounds/artificial-valley.jpg"><img src="backgrounds/artificial-valley.jpg" width="100%" alt="artificial-valley"></a></td><td><a href="backgrounds/bars.jpg"><img src="backgrounds/bars.jpg" width="100%" alt="bars"></a></td><td><a href="backgrounds/basement.jpg"><img src="backgrounds/basement.jpg" width="100%" alt="basement"></a></td><td><a href="backgrounds/car-wreck.webp"><img src="backgrounds/car-wreck.webp" width="100%" alt="car-wreck"></a></td></tr>
+<tr><td><a href="backgrounds/clouds-5.jpg"><img src="backgrounds/clouds-5.jpg" width="100%" alt="clouds-5"></a></td><td><a href="backgrounds/clouds.webp"><img src="backgrounds/clouds.webp" width="100%" alt="clouds"></a></td><td><a href="backgrounds/cool.jpg"><img src="backgrounds/cool.jpg" width="100%" alt="cool"></a></td><td><a href="backgrounds/cottages-river.webp"><img src="backgrounds/cottages-river.webp" width="100%" alt="cottages-river"></a></td></tr>
+<tr><td><a href="backgrounds/dark-waves.jpg"><img src="backgrounds/dark-waves.jpg" width="100%" alt="dark-waves"></a></td><td><a href="backgrounds/disco.webp"><img src="backgrounds/disco.webp" width="100%" alt="disco"></a></td><td><a href="backgrounds/droplets.webp"><img src="backgrounds/droplets.webp" width="100%" alt="droplets"></a></td><td><a href="backgrounds/eclipse.jpg"><img src="backgrounds/eclipse.jpg" width="100%" alt="eclipse"></a></td></tr>
+<tr><td><a href="backgrounds/excalibur-lake.jpg"><img src="backgrounds/excalibur-lake.jpg" width="100%" alt="excalibur-lake"></a></td><td><a href="backgrounds/fireplace.gif"><img src="backgrounds/fireplace.gif" width="100%" alt="fireplace"></a></td><td><a href="backgrounds/flying-comets-clouds.jpg"><img src="backgrounds/flying-comets-clouds.jpg" width="100%" alt="flying-comets-clouds"></a></td><td><a href="backgrounds/keyboard.webp"><img src="backgrounds/keyboard.webp" width="100%" alt="keyboard"></a></td></tr>
+<tr><td><a href="backgrounds/lantern-light-room.webp"><img src="backgrounds/lantern-light-room.webp" width="100%" alt="lantern-light-room"></a></td><td><a href="backgrounds/minimalist-black-hole.png"><img src="backgrounds/minimalist-black-hole.png" width="100%" alt="minimalist-black-hole"></a></td><td><a href="backgrounds/pixel-planet.png"><img src="backgrounds/pixel-planet.png" width="100%" alt="pixel-planet"></a></td><td><a href="backgrounds/puffy-stars.jpg"><img src="backgrounds/puffy-stars.jpg" width="100%" alt="puffy-stars"></a></td></tr>
 <tr><td><a href="backgrounds/sakura-aura.jpg"><img src="backgrounds/sakura-aura.jpg" width="100%" alt="sakura-aura"></a></td><td><a href="backgrounds/sushi.jpg"><img src="backgrounds/sushi.jpg" width="100%" alt="sushi"></a></td><td><a href="backgrounds/swirls.jpg"><img src="backgrounds/swirls.jpg" width="100%" alt="swirls"></a></td><td><a href="backgrounds/tree.jpg"><img src="backgrounds/tree.jpg" width="100%" alt="tree"></a></td></tr>
 <tr><td><a href="backgrounds/voyager-10.jpg"><img src="backgrounds/voyager-10.jpg" width="100%" alt="voyager-10"></a></td><td></td><td></td><td></td></tr>
 </table>
@@ -257,9 +266,11 @@ All wallpapers in this theme are sourced from [SleepyCatHey/CozyPixels](https://
 
 ## 📰 License
 
-For this repository, the same approach as in CozyPixels applies — all wallpapers are sourced from that repo, and I claim none of the artwork as my own.
+- **Theme code, palette, configuration and documentation**: MIT License — see [`LICENSE`](LICENSE). Copyright (c) 2026 itsVoid-TV.
+- **Wallpapers** (`backgrounds/`): sourced from [SleepyCatHey/CozyPixels](https://github.com/SleepyCatHey/CozyPixels), MIT License, Copyright (c) 2025 Sam! — the full notice is included in [`LICENSE`](LICENSE). Some wallpapers were recompressed to WebP for this theme; the artwork itself is unchanged in spirit and credit stays with the original authors.
+- **Walker stylesheet** (`extras/walker/themes/catppuccin-mocha/style.css`): GPL-3.0-or-later, as it is a Catppuccin Mocha adaptation of Walker's default theme stylesheet.
 
-If you would like something removed:
+If you own artwork in this repository and would like it removed or credited differently:
 1. Create an issue with proof of ownership.
 2. Specify whether you would like it removed or credited.
 
