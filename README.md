@@ -1,5 +1,7 @@
 # Catppuccin Mocha — Omarchy Theme
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/catppuccin-mocha)
+
 A cozy, dark **Catppuccin Mocha**-inspired theme for **Omarchy**, bundled with a curated collection of pixel-art, atmospheric, and minimalist wallpapers — plus matching extras for Ghostty, btop, Fastfetch, Neovim, the Omarchy 4 shell, icons and Steam.
 
 ## ✨ Features
@@ -42,7 +44,7 @@ A cozy, dark **Catppuccin Mocha**-inspired theme for **Omarchy**, bundled with a
 
 ## 📦 Installation
 
-This is the public repository [`itsVoid-TV/omarchy-catppuccin-mocha-theme`](https://github.com/itsVoid-TV/omarchy-catppuccin-mocha-theme) (theme page: `themes.omarchy.org/themes/catppuccin-mocha` once listed). Omarchy derives the install name `catppuccin-mocha` from the repository name, so the canonical folder is `~/.config/omarchy/themes/catppuccin-mocha` and the theme appears as **Catppuccin Mocha**. The commands below use that folder — set it once for copy-paste:
+This is the public repository [`itsVoid-TV/omarchy-catppuccin-mocha-theme`](https://github.com/itsVoid-TV/omarchy-catppuccin-mocha-theme), listed on the [Omarchy Theme Marketplace](https://themes.omarchy.org/themes/catppuccin-mocha). Omarchy derives the install name `catppuccin-mocha` from the repository name, so the canonical folder is `~/.config/omarchy/themes/catppuccin-mocha` and the theme appears as **Catppuccin Mocha**. The commands below use that folder — set it once for copy-paste:
 
 ```bash
 THEME="$HOME/.config/omarchy/themes/catppuccin-mocha"
@@ -66,7 +68,7 @@ gh repo clone itsVoid-TV/omarchy-catppuccin-mocha-theme ~/.config/omarchy/themes
 
 ### Option 3: Marketplace
 
-Once the theme is listed, install it from the [Omarchy Theme Marketplace](https://themes.omarchy.org/) or with the Omarchy theme browser. Marketplace installs are managed copies of the repository; if `extras/` is not present in your installation and you want the optional extras, clone the repository as above.
+The theme is listed on the [Omarchy Theme Marketplace](https://themes.omarchy.org/themes/catppuccin-mocha) (also available inside Omarchy through the [Theme Marketplace plugin](https://plugins.omarchy.org/plugin.html?id=tahayvr.theme-marketplace)). The marketplace installs the repo with the same `omarchy theme install https://github.com/itsVoid-TV/omarchy-catppuccin-mocha-theme` command as Option 1; managed or sparse marketplace copies may stage only the palette, wallpapers, `README.md`, `LICENSE` and `preview.png`. If `extras/` is not present in your installation and you want the optional extras, use the `omarchy theme install` command or clone the repository as above.
 
 > **Existing local checkouts:** an older folder named `Catpuccin-Mocca` (shown as **Catpuccin Mocca**) still works exactly the same — just point `THEME` at that folder and pick that name when switching themes.
 
